@@ -1,5 +1,7 @@
 # gbl-agent-skills
 
+[English](README.en.md)
+
 반복 절차의 스킬화, 에이전트 지침 충돌 점검, 사람 전용 행동 분리를 다루는 공개용 Agent Skills 한국어 문서 모음입니다.
 
 별도 실행 코드 없이 `SKILL.md` 규칙만으로 동작하며, 사용자가 요청한 언어로 응답합니다.
